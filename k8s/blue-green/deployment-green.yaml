@@ -23,7 +23,7 @@ spec:
         - name: inventario-app
 
           # Reemplaza usuario y SHA_GREEN.
-          image: ghcr.io/REEMPLAZAR_USUARIO/inventario-app:SHA_GREEN
+          image: ghcr.io/josevac1/deberci-cd:4ff733dd75a7ed47af6b96560e64418fe18ad656
           imagePullPolicy: Always
 
           ports:
@@ -77,4 +77,3 @@ spec:
             limits:
               cpu: 250m
               memory: 256Mi
-              
