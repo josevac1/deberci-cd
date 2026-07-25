@@ -36,7 +36,7 @@ spec:
         - name: inventario-app
 
           # CAMBIA el usuario y coloca el SHA real de tu commit.
-          image: ghcr.io/REEMPLAZAR_USUARIO/inventario-app:latest
+          image: ghcr.io/josevac1/deberci-cd:1bd9445b1fff240c7392e678021b736b2bb877ba
 
           # Obliga a Kubernetes a comprobar la imagen en GHCR.
           imagePullPolicy: Always
